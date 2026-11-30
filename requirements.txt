@@ -1,0 +1,14 @@
+
+earthaccess
+xarray
+numpy
+pandas
+geopandas
+shapely
+fsspec
+s3fs
+scipy
+h5netcdf
+netCDF4
+rasterio
+matplotlib
