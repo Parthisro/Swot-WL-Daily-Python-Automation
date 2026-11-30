@@ -4,6 +4,7 @@ xarray
 numpy
 pandas
 geopandas
+pyogrio
 shapely
 fsspec
 s3fs
