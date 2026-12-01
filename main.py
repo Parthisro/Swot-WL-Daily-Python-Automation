@@ -19,7 +19,7 @@ CSV_PATH = "input/Swot_tile_pass_no.csv"
 OUT_CSV_FOLDER = "output"
 TEMP_DOWNLOAD = "temp_download"
 
-start_date = "2023-07-15"
+start_date = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%d")
 end_date = (datetime.now(timezone.utc) + timedelta(days=1)).strftime("%Y-%m-%d")
 
 N_DOWNLOAD_THREADS = 4
