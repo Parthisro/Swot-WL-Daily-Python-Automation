@@ -2,7 +2,7 @@ name: Daily SWOT Python Automation
 
 on:
   schedule:
-      - cron: "30 2 * * *"   # 02:30 UTC = 08:00 IST
+          - cron: "17 0 * * *"   # 00:17 UTC = 05:47 IST
   workflow_dispatch:
 
 permissions:
